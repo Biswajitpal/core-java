@@ -1,5 +1,8 @@
+package test;
 import java.util.HashMap;
 import java.util.Map;
+
+import Function;
 
 public class Function {
     public static void fib(int num) {

@@ -23,14 +23,14 @@ public class MyThread extends Thread {
         MyThread obj1 = new MyThread("My-thread");
         obj1.setPriority(Thread.MIN_PRIORITY);
         obj1.start();
-        // mid
+        /* // mid
         MyThread obj2 = new MyThread("My-thread");
         obj2.setPriority(4);
         obj2.start();
         //High
         MyThread obj3 = new MyThread("My-thread");
         obj3.setPriority(Thread.MAX_PRIORITY);
-        obj3.start();
+        obj3.start(); */
 
     }
 }

@@ -1,15 +1,11 @@
 import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.Collection;
-import java.util.Collections;
 import java.util.Comparator;
 import java.util.HashMap;
-import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
-import java.util.Set;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
@@ -99,10 +95,10 @@ public class Test1 {
                 // .sorted(Map.Entry.comparingByValue())
                 .sorted(Map.Entry.<Integer, String>comparingByValue().reversed())
                 .collect(Collectors.toMap(
-                        Map.Entry::getKey,
-                        Map.Entry::getValue,
-                        (a, b) -> a,
-                        LinkedHashMap::new
+                    Map.Entry::getKey,
+                    Map.Entry::getValue,
+                    (a, b) -> a,
+                    LinkedHashMap::new
                 ));
         System.out.println(sortedMap);
     }
@@ -164,9 +160,7 @@ public class Test1 {
         List<String> strings = Arrays.asList("apple", "banana", "kiwi", " orange", "grape");
         String largestString = strings.stream().max((s1, s2) -> Integer.compare(s1.length(), s2.length())).orElse(null);
         // System.out.println(largestString);
-        System.out.println(strings.stream()
-                .max(Comparator.comparingInt(String::length))
-                .orElse(null));
+        System.out.println(strings.stream().max(Comparator.comparingInt(String::length)).orElse(null));
 
 
     }
